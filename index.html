@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="24-hour stories: post a photo, it lives for a day, then fades. Client-side only." />
+    <title>24-Hour Stories</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="eyebrow">stories, ephemeral by design</p>
+      <h1 class="site-header__title">24-Hour <span class="site-header__accent">Stories</span></h1>
+      <p class="site-header__note">Post a photo. It lives here for exactly one day, then fades without a trace.</p>
+    </header>
+
+    <main>
+      <section class="rail" aria-labelledby="rail-heading">
+        <h2 id="rail-heading" class="visually-hidden">Your stories</h2>
+        <div id="rail" class="rail__scroller"></div>
+      </section>
+    </main>
+
+    <div id="viewer-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    <input id="file-input" type="file" accept="image/*" class="visually-hidden" hidden />
+  </body>
+</html>

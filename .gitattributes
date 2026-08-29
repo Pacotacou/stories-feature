@@ -1,0 +1,30 @@
+# Normalize line endings for everything Git treats as text
+* text=auto eol=lf
+
+# Source & docs
+*.js    text
+*.ts    text
+*.json  text
+*.css   text
+*.html  text
+*.yml   text
+*.yaml  text
+*.md    text
+*.sh    text
+
+# Config
+*.config.* text
+.gitignore    text
+.editorconfig text
+LICENSE       text
+
+# Binary assets
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.svg   text
+*.ico   binary
+*.woff  binary
+*.woff2 binary
